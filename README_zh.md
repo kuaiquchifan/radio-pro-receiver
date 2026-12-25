@@ -75,5 +75,5 @@ sounds/：界面音效资源
 
 ## 作者与致谢
 
-Author: Junliang Li
+Author: Junliang Li  
 Email: 940747544@qq.com
